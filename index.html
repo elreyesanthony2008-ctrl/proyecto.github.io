@@ -1,0 +1,55 @@
+<html>
+<head>
+  <title>Formulario Alternativo</title>
+</head>
+<body style="background-color: #e2dc8a; font-family: 'Trebuchet MS', sans-serif; padding: 40px;">
+  <center>
+    <h1 style="font-family:'Lucida Grande' ;font-size: 40px; font-style: italic;" >PROYECTO INTERDISCIPLINARIO</h1>
+  </center>
+  <form method="post" style="max-width: 420px; margin: auto; background-color: #ffffff; padding: 35px 30px; border-radius: 25px; box-shadow: 0 8px 25px rgba(0, 150, 136, 0.3);">
+    <h2 style="text-align: center; color: #00796b; margin-bottom: 30px;">FORMULARIO🌱</h2>
+    <p style="margin-bottom: 20px; color: #00796b; font-weight: bold;">
+      🗓 Fecha de producción<br>
+      <input type="date" name="fecha" required style="width: 100%; padding: 10px; border: 2px solid #b2dfdb; border-radius: 10px; font-size: 15px;">
+    </p>
+     <p style="margin-bottom: 20px; color: #00796b; font-weight: bold;">
+      🧴 Tipo de plástico<br>
+      <select name="tipo" required style="width: 100%; padding: 10px; border: 2px solid #b2dfdb; border-radius: 10px; font-size: 15px;">
+      <option value="">Seleccionar..</option>
+        <option value="PET">PET (Tereftalato de polietileno)</option>
+        <option value="HDPE">HDPE (Polietileno de alta densidad)</option>
+        <option value="PVC">PVC (Policloruro de vinilo)</option>
+        <option value="LDPE">LDPE (Polietileno de baja densidad)</option>
+        <option value="PP">PP (Polipropileno)</option>
+        <option value="PS">PS (Poliestireno)</option>
+        <option value="Otros">Otros (plásticos mixtos)</option>
+      </select>
+    </p>
+    <p style="margin-bottom: 20px; color: #00796b; font-weight: bold;">
+      ⚖️ Peso (kg)<br>
+      <input type="number" step="0.01" name="peso" required style="width: 100%; padding: 10px; border: 2px solid #b2dfdb; border-radius: 10px; font-size: 15px;">
+    </p>
+ <p style="margin-bottom: 25px; color: #00796b; font-weight: bold;">
+      🎨 Selecciona un color<br>
+      <input type="color" name="color" value="#00796b"
+        style="width: 40px; height: 40px; border: none; border-radius: 50%; cursor: pointer; display: inline-block; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+    </p>
+    <p style="margin-bottom: 20px; color: #00796b; font-weight: bold;">
+      👤 Responsable<br>
+      <input type="text" name="responsable" placeholder="Nombre completo" required 
+        style="width: 100%; padding: 10px; border: 2px solid #b2dfdb; border-radius: 10px; font-size: 15px;">
+    </p>
+    <p style="margin-bottom: 30px; color: #00796b; font-weight: bold;">
+      💰 Costo estimado<br>
+      <input type="number" step="0.01" name="costo" required 
+        style="width: 100%; padding: 10px; border: 2px solid #b2dfdb; border-radius: 10px; font-size: 15px;">
+    </p>
+    <p>
+      <button type="submit" 
+        style="width: 100%; padding: 12px; background-color: #00796b; color: white; font-size: 16px; font-weight: bold; border: none; border-radius: 12px; cursor: pointer;">
+        ✅ Registrar
+      </button>
+    </p>
+  </form>
+</body>
+</html>
